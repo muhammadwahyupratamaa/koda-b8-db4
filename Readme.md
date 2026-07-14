@@ -34,8 +34,8 @@ USER_SESSIONS{
 }
 
 PASSWORD_RESETS {
-    INT id pk
-    INT user_id fk
+    INT id PK
+    INT user_id FK
     VARCHAR token
     TIMESTAMP expired_at
     TIMESTAMP created_at
